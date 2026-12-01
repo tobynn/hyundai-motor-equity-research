@@ -2,8 +2,15 @@
   "company": "현대자동차",
   "stock_code": "005380",
   "corp_code": "00164742",
-  "last_update_utc": "2026-11-20T05:43:17Z",
+  "last_update_utc": "2026-12-01T11:56:04Z",
   "filings": [
+    {
+      "receipt_number": "20261201800598",
+      "receipt_date": "20261201",
+      "report_name": "영업(잠정)실적(공정공시)              ",
+      "filer": "현대자동차",
+      "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800598"
+    },
     {
       "receipt_number": "20261116001437",
       "receipt_date": "20261116",

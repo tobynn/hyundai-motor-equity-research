@@ -6,6 +6,7 @@
 
 | 접수일 | 공시명 | 제출인 | 원문 |
 | --- | --- | --- | --- |
+| 20261201 | 영업(잠정)실적(공정공시)               | 현대자동차 | [DART 원문](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800598) |
 | 20261116 | 분기보고서 (2026.09) | 현대자동차 | [DART 원문](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001437) |
 | 20261102 | 영업(잠정)실적(공정공시)               | 현대자동차 | [DART 원문](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102800520) |
 | 20261029 | 연결재무제표기준영업(잠정)실적(공정공시) | 현대자동차 | [DART 원문](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261029800228) |
