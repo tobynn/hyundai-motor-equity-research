@@ -1,0 +1,31 @@
+{
+  "reference_close_date": "2026-12-07",
+  "reference_close": 268000,
+  "reference_price_source": "https://markets.hankyung.com/stock/005380/chart",
+  "target_historical": 406000,
+  "price_difference_only": 0.5149253731343284,
+  "implied_multiple_of_2027_eps_proxy": 9.266879820336127,
+  "reverse_dcf": {
+    "equity_bn": 70428.08568445455,
+    "vehicle_ev_bn": 27125.483565754563,
+    "pv_explicit_bn": 10735.590757123739,
+    "pv_terminal_bn": 16389.892808630822,
+    "required_2031_nopat_bn": 2371.4709760209876,
+    "implied_2031_ebit_margin": 0.018684769744886445
+  },
+  "annual_sales_target": 4000000,
+  "jan_nov_sales": 3550829,
+  "nov_sales": 331494,
+  "dec_units_to_meet_guidance": 449171,
+  "required_dec_vs_nov": 0.3549898339034794,
+  "sales_source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800598",
+  "one_pctpoint_2027_margin_one_year_only_per_share": 3843.3983377651703,
+  "one_trillion_won_equity_per_share": 3805.861077819553,
+  "warnings": [
+    "2026-12-07 price check only; no revaluation or new recommendation",
+    "reverse is mechanical, not evidence of actual market expectations",
+    "2027 margin sensitivity excludes future and terminal spillovers",
+    "dividends excluded",
+    "2026 year-end assets and Nov 26 Kia market values still mixed"
+  ]
+}
